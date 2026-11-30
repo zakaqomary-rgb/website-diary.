@@ -1,2 +1,1 @@
-# website-diary.
-zzzzzzz
+# zzzzzz
